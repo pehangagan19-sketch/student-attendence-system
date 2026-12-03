@@ -1,0 +1,10 @@
+# compiled files
+*.exe
+*.o
+attendance_app
+
+# runtime data
+students.txt
+attendance.txt
+
+.vscode/
